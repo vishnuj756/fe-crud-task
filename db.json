@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "firstName": "adom",
+      "lastName": "warlok",
+      "phone": "8871942880",
+      "email": "sadsd@mail.com",
+      "id": 2
+    },
+    {
+      "firstName": "vishal",
+      "lastName": "shivhare",
+      "phone": "9923746234",
+      "email": "vishak@mail.com",
+      "id": 3
+    }
+  ]
+}
